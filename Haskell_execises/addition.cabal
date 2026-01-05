@@ -1,0 +1,19 @@
+-- addition.cabal
+name:           addition
+version:        0.1.0.0
+license-file:   LICENSE 
+author:         Larisa
+maintainer:     vi.larisaioana@gmail.com
+category:       Text
+build-type:     Simple
+cabal-version:  >=1.10
+
+
+library ch14
+    exposed-modules:    Addition 
+    ghc-options:        -Wall -fwarn-tabs
+    build-depends:      base >=4.7 && <5
+                        , hspec
+                        , QuickCheck
+    hs-source-dirs:     ./chapter_14/
+    default-language:   Haskell2010

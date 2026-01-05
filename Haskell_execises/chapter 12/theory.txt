@@ -1,0 +1,6 @@
+!!Lifted vs unlifted types!!
+
+kind * is the kind of all standard lifted types, while types that have the kind # are unlifted
+lifted = can inhabit bottom
+unlifted = cannot - || -
+!special case! newtypes = kind *, but unlifted
